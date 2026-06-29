@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#101827"/>
+  <circle cx="1080" cy="120" r="180" fill="#22c55e" opacity="0.18"/>
+  <circle cx="160" cy="560" r="220" fill="#38bdf8" opacity="0.14"/>
+  <text x="90" y="250" fill="#f8fafc" font-family="Arial, sans-serif" font-size="82" font-weight="700">dotenv-quote-fixer</text>
+  <text x="94" y="335" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="36">Normalize .env quoting before deploys break</text>
+  <text x="94" y="430" fill="#86efac" font-family="monospace" font-size="34">npx dotenv-quote-fixer .env.example --check</text>
+</svg>
